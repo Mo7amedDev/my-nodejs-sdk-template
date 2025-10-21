@@ -1,0 +1,16 @@
+create new folder and run in terminal on this folder:
+pnpm init
+pnpm add axios
+pnpm add -D typescript rollup @rollup/plugin-typescript @rollup/plugin-node-resolve @rollup/plugin-commonjs rollup-plugin-dts
+
+
+mkdir src
+mkdir src/core
+mkdir src/browser
+
+
+Whenever you want to create a new SDK:
+
+Copy the template
+cp -r sdk-template my-new-sdk
+cd my-new-sdk
