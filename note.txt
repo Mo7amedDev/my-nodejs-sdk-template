@@ -14,3 +14,15 @@ Whenever you want to create a new SDK:
 Copy the template
 cp -r sdk-template my-new-sdk
 cd my-new-sdk
+
+
+1️⃣ Using your SDK template to create a new SDK locally
+
+You don’t need to publish it to npm for this. You can just:
+cp -r sdk-template my-new-sdk
+cd my-new-sdk
+
+2️⃣ Using npm to share the template officially
+
+If you publish your SDK template to npm (e.g., npm publish), you can then do:
+pnpm create my-sdk-template new-sdk-name
